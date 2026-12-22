@@ -1,6 +1,6 @@
 name: Claude Auto Review
 
-# PR を Claude Opus 5.5 が自動レビューし、指摘ゼロなら squash マージ、改善提案や問題があれば理由をコメントする。
+# PR を Claude Opus 5.6 が自動レビューし、指摘ゼロなら squash マージ、改善提案や問題があれば理由をコメントする。
 # 処理本体とレビュー手順は dukilab/claude-auto-review-template に一元化されている（このファイルは呼び出すだけ）。
 # 動作にはリポジトリシークレット CLAUDE_CODE_OAUTH_TOKEN が必要（未登録ならスキップ）。
 
