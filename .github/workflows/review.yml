@@ -2,7 +2,7 @@ name: Claude Auto Review (reusable)
 
 # 再利用可能なワークフロー本体。各リポジトリの .github/workflows/claude-auto-review.yml から
 #   uses: dukilab/claude-auto-review-template/.github/workflows/review.yml@main
-# で呼び出される。PR を Claude Opus 5.5 がレビューし、指摘ゼロなら squash マージ、
+# で呼び出される。PR を Claude Opus 5.6 がレビューし、指摘ゼロなら squash マージ、
 # 改善提案や問題があれば理由をコメントする（マージしない）。
 #
 # レビュー手順（.claude/skills/pr-auto-review/SKILL.md）は、このテンプレートリポジトリの
@@ -26,7 +26,7 @@ on:
         required: false
 
 env:
-  CLAUDE_MODEL: claude-opus-5-5
+  CLAUDE_MODEL: claude-opus-5-6
 
 jobs:
   review:
